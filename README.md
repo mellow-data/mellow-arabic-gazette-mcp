@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://mellow-data-portal.pages.dev">Mellow Data Portal</a> &middot;
-  <a href="https://mellow-arabic-gazette.seris-omarchakib.workers.dev/openapi.json">OpenAPI 3.1</a> &middot;
-  <a href="https://mellow-arabic-gazette.seris-omarchakib.workers.dev/.well-known/mcp/server-card.json">MCP Server Card</a> &middot;
-  <a href="https://mellow-arabic-gazette.seris-omarchakib.workers.dev/llms.txt">llms.txt</a>
+  <a href="https://mellow-arabic-gazette.mellow-data.workers.dev/openapi.json">OpenAPI 3.1</a> &middot;
+  <a href="https://mellow-arabic-gazette.mellow-data.workers.dev/.well-known/mcp/server-card.json">MCP Server Card</a> &middot;
+  <a href="https://mellow-arabic-gazette.mellow-data.workers.dev/llms.txt">llms.txt</a>
 </p>
 
 ---
@@ -30,7 +30,7 @@ Tracking Arabic official gazettes normally means downloading scattered governmen
 
 ## MCP Tools
 
-All six tools run over Streamable HTTP (`POST` JSON-RPC 2.0) at `https://mellow-arabic-gazette.seris-omarchakib.workers.dev/mcp`.
+All six tools run over Streamable HTTP (`POST` JSON-RPC 2.0) at `https://mellow-arabic-gazette.mellow-data.workers.dev/mcp`.
 
 | Tool | Auth | What It Does |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ Add this entry to `claude_desktop_config.json` or `.cursor/mcp.json`:
   "mcpServers": {
     "mellow-arabic-gazette": {
       "type": "http",
-      "url": "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/mcp"
+      "url": "https://mellow-arabic-gazette.mellow-data.workers.dev/mcp"
     }
   }
 }
@@ -71,7 +71,7 @@ Add this entry to `.vscode/mcp.json`:
   "servers": {
     "mellow-arabic-gazette": {
       "type": "http",
-      "url": "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/mcp"
+      "url": "https://mellow-arabic-gazette.mellow-data.workers.dev/mcp"
     }
   }
 }
@@ -86,7 +86,7 @@ Include `X-API-Key` in `headers` for full pagination and alert rule management:
   "mcpServers": {
     "mellow-arabic-gazette": {
       "type": "http",
-      "url": "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/mcp",
+      "url": "https://mellow-arabic-gazette.mellow-data.workers.dev/mcp",
       "headers": {
         "X-API-Key": "YOUR_API_KEY"
       }
@@ -102,25 +102,25 @@ Include `X-API-Key` in `headers` for full pagination and alert rule management:
 Check live counts by jurisdiction and sector:
 
 ```bash
-curl -s "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/v1/health"
+curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/health"
 ```
 
 Search Qatar tax decrees (free 5-row preview):
 
 ```bash
-curl -s "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/v1/decrees?jurisdiction=QA&sector=tax&limit=3"
+curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees?jurisdiction=QA&sector=tax&limit=3"
 ```
 
 Search recent Egypt decrees from Manshurat:
 
 ```bash
-curl -s "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/v1/decrees?jurisdiction=EG&limit=3"
+curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees?jurisdiction=EG&limit=3"
 ```
 
 Download an Excel-ready UTF-8 BOM CSV sample:
 
 ```bash
-curl -s "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/v1/decrees/export.csv?jurisdiction=QA&limit=3" -o decrees.csv
+curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees/export.csv?jurisdiction=QA&limit=3" -o decrees.csv
 ```
 
 ---
