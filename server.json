@@ -19,7 +19,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mellow-arabic-gazette.seris-omarchakib.workers.dev/mcp",
+      "url": "https://mellow-arabic-gazette.mellow-data.workers.dev/mcp",
       "headers": [
         {
           "name": "X-API-Key",
