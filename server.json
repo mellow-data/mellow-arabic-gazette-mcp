@@ -4,7 +4,7 @@
   "title": "Mellow Arabic Official Gazette MCP",
   "description": "Bilingual Arabic and English official gazette search and UTF-8 CSV export for Qatar and Egypt.",
   "version": "1.0.1",
-  "websiteUrl": "https://mellow-data-portal.pages.dev",
+  "websiteUrl": "https://mellowdata.net",
   "repository": {
     "url": "https://github.com/mellow-data/mellow-arabic-gazette-mcp",
     "source": "github"
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mellow-arabic-gazette.mellow-data.workers.dev/mcp",
+      "url": "https://gazette.mellowdata.net/mcp",
       "headers": [
         {
           "name": "X-API-Key",
