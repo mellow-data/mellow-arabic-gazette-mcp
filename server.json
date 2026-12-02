@@ -2,16 +2,16 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mellow-data/mellow-arabic-gazette-mcp",
   "title": "Mellow Arabic Official Gazette MCP",
-  "description": "Bilingual Arabic and English official gazette search and UTF-8 CSV export for Qatar and Egypt.",
-  "version": "1.0.1",
-  "websiteUrl": "https://mellowdata.net",
+  "description": "Bilingual Arabic and English official gazette search and UTF-8 BOM CSV export for Qatar and Egypt.",
+  "version": "1.0.2",
+  "websiteUrl": "https://mellowdata.net/arabic-official-gazette-api",
   "repository": {
     "url": "https://github.com/mellow-data/mellow-arabic-gazette-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/mellow-data/mellow-arabic-gazette-mcp/main/assets/logo.png",
+      "src": "https://mellowdata.net/logo.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
@@ -25,8 +25,8 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "Optional API key for full pagination and saved alert rules. Omit for free 5-row previews.",
-          "isRequired": false,
+          "description": "Mellow Data API key for querying bilingual decrees, CSV exports, and alert rules.",
+          "isRequired": true,
           "isSecret": true
         }
       ]
