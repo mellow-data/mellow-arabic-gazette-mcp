@@ -108,29 +108,29 @@ curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/health"
 Search Qatar tax decrees (free 5-row preview):
 
 ```bash
-curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees?jurisdiction=QA&sector=tax&limit=3"
+curl -s -H "X-API-Key: YOUR_API_KEY" "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees?jurisdiction=QA&sector=tax&limit=3"
 ```
 
 Search recent Egypt decrees from Manshurat:
 
 ```bash
-curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees?jurisdiction=EG&limit=3"
+curl -s -H "X-API-Key: YOUR_API_KEY" "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees?jurisdiction=EG&limit=3"
 ```
 
 Download an Excel-ready UTF-8 BOM CSV sample:
 
 ```bash
-curl -s "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees/export.csv?jurisdiction=QA&limit=3" -o decrees.csv
+curl -s -H "X-API-Key: YOUR_API_KEY" "https://mellow-arabic-gazette.mellow-data.workers.dev/v1/decrees/export.csv?jurisdiction=QA&limit=3" -o decrees.csv
 ```
 
 ---
 
 ## Related Mellow Data Servers
 
-- **Mellow Data MCP (6 Public Datasets, 97,343 Rows):** [mellow-data/mellow-data-mcp](https://github.com/mellow-data/mellow-data-mcp)
+- **Mellow Data MCP (6 Public Datasets, 95,722 Rows):** [mellow-data/mellow-data-mcp](https://github.com/mellow-data/mellow-data-mcp)
 - **Mellow Visual IP Watch MCP (UKIPO + WIPO Hague):** [mellow-data/mellow-ip-watch-mcp](https://github.com/mellow-data/mellow-ip-watch-mcp)
 - **Live Portal:** [mellow-data-portal.pages.dev](https://mellow-data-portal.pages.dev)
-- **Support:** `support@mellowdata.dev`
+- **Support:** `y4gamer2@gmail.com`
 
 ## License
 
